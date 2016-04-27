@@ -15,7 +15,7 @@ The Sheraton is located very centrally in Stockholm city, only steps away from t
 
 ## Price
 
-EEE Euros per person, to be paid before May 15th 2016.
+190 Euros per person, to be paid before May 15th 2016. All attendees should get a personal invitation to an Eventbrite page for the payment.
 
 ## Sponsor
 
