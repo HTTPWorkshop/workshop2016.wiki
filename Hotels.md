@@ -25,7 +25,7 @@ There are *many* alternative hotels within a short walking distance (10 minutes)
 
 - [Freys Hotel](http://www.freyshotels.com/en)
 - [Lord Nelson Hotel](http://www.thecollectorshotels.se/en/lord-nelson/)
+- [Scandic Continental](https://www.scandichotels.com/hotels/sweden/stockholm/scandic-continental)
 - [Comfort Hotel Stockholm](https://www.choicehotels.com/sweden/stockholm/comfort-inn-hotels/se030)
 - [First Hotel Kungsbron](http://www.kungsbronhotell.se/)
 - [HTL Hotels Kungsgatan](http://htlhotels.com/hotels/kungsgatan/)
-
