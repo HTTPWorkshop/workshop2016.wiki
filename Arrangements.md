@@ -1,7 +1,9 @@
 
-## Dates
+## When
 
 **July 25th to July 27th, 2016**
+
+The rooms will be open at 9am; we'll start each day at 9:30 sharp.
 
 ## Where
 
