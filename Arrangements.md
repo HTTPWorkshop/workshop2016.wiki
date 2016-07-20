@@ -3,7 +3,7 @@
 
 **July 25th to July 27th, 2016**
 
-The rooms will be open at 9am; we'll start each day at 9:30 sharp.
+The rooms will be open at 9am; we'll start each day at 9:30 sharp. The room is called "St Erikssalen" and there should be signs in the lobby.
 
 ## Where
 
