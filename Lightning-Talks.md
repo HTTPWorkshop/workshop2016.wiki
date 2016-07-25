@@ -1,4 +1,4 @@
 *Propose your lightning talk below.*
 
-* Programming TCP for responsiveness  - @kazuho
+* Programming TCP (and HTTP/2) for responsiveness  - @kazuho
 * Cross-origin Blinded Tokens - Nick
