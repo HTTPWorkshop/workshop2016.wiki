@@ -9,3 +9,4 @@
 * Key - not
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
 * Push-Policy header field - Hervé
+* stale-if-error stale-while-revalidate - Artur
