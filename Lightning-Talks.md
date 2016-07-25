@@ -6,4 +6,5 @@
 * Byte Ranges and Encryption Encoding - Magnus W
 * Trailers - Artur
 * Experience with Server Push in practice - Ranjeeth
-* Key - mnot
+* Key - not
+* Open multiple connections for each DNS reply - Artur
