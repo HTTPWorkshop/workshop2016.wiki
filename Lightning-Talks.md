@@ -1,6 +1,6 @@
 *Propose your lightning talk below.*
 
-* Programming TCP (and HTTP/2) for responsiveness  - @kazuho
+* Programming TCP to avoid head-of-line blocking - @kazuho
 * Cross-origin Blinded Tokens - Nick
 * HTTP Mobility - Magnus W
 * Byte Ranges and Encryption Encoding - Magnus W
