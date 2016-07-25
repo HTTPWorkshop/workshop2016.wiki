@@ -10,3 +10,4 @@
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
 * Push-Policy header field - Hervé
 * stale-if-error stale-while-revalidate - Artur
+* HTTP/3 - why we need to roto-till the semantics
