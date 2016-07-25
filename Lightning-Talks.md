@@ -11,3 +11,4 @@
 * Push-Policy header field - Hervé
 * stale-if-error stale-while-revalidate - Artur
 * HTTP/3 - why we need to roto-till the semantics - PHK
+* Head-of-line blocking in QUIC - Mike B.
