@@ -13,6 +13,7 @@
 * Cross-origin Blinded Tokens - Nick
 * Trailers - Artur
 * Key - mnot
+* Gzip dictionaries - Vlad
 * stale-if-error stale-while-revalidate - Artur
 * Byte Ranges and Encryption Encoding - Magnus W Slides: http://www.denstore.se/IETF/http-ws-2016-byte-ranges.pdf
 * Push-Policy header field - Hervé
