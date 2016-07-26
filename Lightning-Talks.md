@@ -2,7 +2,7 @@
 
 * Programming TCP to avoid head-of-line blocking - @kazuho
 * An attempt to define the HTTP "transport" semantics -- Wenbo Z.
-* HTTP/3 - why we need to roto-till the semantics - PHK
+* HTTP/3 - why we need to roto-till the semantics - PHK slides: http://phk.freebsd.dk/misc/http3_or_bust.pdf
 * Head-of-line blocking in QUIC - Mike B.
 * HTTP Mobility - Magnus W
 * WebSockets -- What's up with that? -- Brad
