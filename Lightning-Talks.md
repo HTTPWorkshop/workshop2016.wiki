@@ -16,5 +16,4 @@
 * stale-if-error stale-while-revalidate - Artur
 * Byte Ranges and Encryption Encoding - Magnus W Slides: http://www.denstore.se/IETF/http-ws-2016-byte-ranges.pdf
 * Push-Policy header field - Hervé
-* TLS Adoption/TLS 1.3 Implementations(https://drive.google.com/file/d/0B8m2iMhiJHBdZHEtaU1TRkhfenc/view?usp=sharing)
-
+* TLS Adoption/TLS 1.3 Implementations(https://drive.google.com/file/d/0B8m2iMhiJHBdZHEtaU1TRkhfenc/view?usp=sharing) - EKR
