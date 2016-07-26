@@ -1,0 +1,1 @@
+*Ideas for changes in the next major (backwards-incompatible) version of HTTP*
