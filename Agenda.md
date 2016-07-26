@@ -1,8 +1,8 @@
 
 ## Monday
 
-* Welcome, Introduction -- mnot
-* [The State of HTTP](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/state.pdf) -- mnot 
+* Welcome, Introduction -- Mark Nottingham
+* [The State of HTTP](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/state.pdf) -- Mark Nottingham
 * H2 Insights -- Patrick McManus
 * Server Push -- Vlad Krasnov
 * Cache Digest -- Kazuho Oku
