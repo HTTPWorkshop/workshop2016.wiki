@@ -1,4 +1,4 @@
-*Propose your lightning talk below.*
+## Tuesday
 
 * Programming TCP to avoid head-of-line blocking - @kazuho
 * An attempt to define the HTTP "transport" semantics -- Wenbo Z.
@@ -7,6 +7,8 @@
 * HTTP Mobility - Magnus W
 * WebSockets -- What's up with that? -- Brad
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
+
+## Wednesday
 
 * Cross-origin Blinded Tokens - Nick
 * Trailers - Artur
