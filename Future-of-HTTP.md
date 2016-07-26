@@ -1,4 +1,4 @@
-*Things to do in HTTP world*
+*This is list of things that might be interesting to think about in the future regarding HTTP*
 
 ## General work
 
