@@ -10,7 +10,7 @@
 
 ## Tuesday
 
-* TCP Tuning -- Daniel Stenberg
+* [TCP Tuning](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/TCP.pdf) -- Daniel Stenberg
 * QUIC - Jana Iyengar
 * [Lightning Talks](Lightning-Talks)
 * [The Future of HTTP](Future-of-HTTP)
