@@ -4,7 +4,7 @@
 * An attempt to define the HTTP [transport" semantics](https://github.com/bidiweb/http-transport-abstraction) -- Wenbo Z.
 * HTTP/3 - why we need to roto-till the semantics - PHK slides: http://phk.freebsd.dk/misc/http3_or_bust.pdf
 * Head-of-line blocking in QUIC - Mike B.
-* HTTP Mobility - Magnus W Slides: http://www.denstore.se/IETF/HTTP%20Mobility.pptx
+* HTTP Mobility - Magnus W Slides: http://www.denstore.se/IETF/HTTP%20Mobility.pdf
 * WebSockets -- What's up with that? -- Brad
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
 
@@ -14,7 +14,7 @@
 * Trailers - Artur
 * Key - mnot
 * stale-if-error stale-while-revalidate - Artur
-* Byte Ranges and Encryption Encoding - Magnus W
+* Byte Ranges and Encryption Encoding - Magnus W Slides: http://www.denstore.se/IETF/http-ws-2016-byte-ranges.pdf
 * Push-Policy header field - Hervé
 * TLS Adoption/TLS 1.3 Implementations(https://drive.google.com/file/d/0B8m2iMhiJHBdZHEtaU1TRkhfenc/view?usp=sharing)
 
