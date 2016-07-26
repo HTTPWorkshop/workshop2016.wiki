@@ -5,7 +5,7 @@
 * HTTP Mobility - Magnus W
 * Byte Ranges and Encryption Encoding - Magnus W
 * Trailers - Artur
-* Key - not
+* Key - mnot
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
 * Push-Policy header field - Hervé
 * stale-if-error stale-while-revalidate - Artur
