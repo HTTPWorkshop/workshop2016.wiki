@@ -4,7 +4,7 @@
 * An attempt to define the HTTP "transport" semantics -- Wenbo Z.
 * HTTP/3 - why we need to roto-till the semantics - PHK slides: http://phk.freebsd.dk/misc/http3_or_bust.pdf
 * Head-of-line blocking in QUIC - Mike B.
-* HTTP Mobility - Magnus W
+* HTTP Mobility - Magnus W Slides: http://www.denstore.se/IETF/HTTP%20Mobility.pptx
 * WebSockets -- What's up with that? -- Brad
 * Open multiple connections for each ip in a DNS reply- Artur, Moritz
 
