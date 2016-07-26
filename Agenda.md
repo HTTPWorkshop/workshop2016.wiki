@@ -13,7 +13,7 @@
 * TCP Tuning -- Daniel Stenberg
 * QUIC - Jana Iyengar
 * [Lightning Talks](Lightning-Talks)
-* The Future of HTTP
+* [The Future of HTTP](Future-of-HTTP)
 * [Fetch](https://annevankesteren.nl/2016/07/fetch-101) -- Anne van Kesteren
 
 ## Wednesday
@@ -24,4 +24,3 @@
 * Blind Caching -- Martin Thomson
 * JFV - Julian Reschke
 * Wrap-up
-
