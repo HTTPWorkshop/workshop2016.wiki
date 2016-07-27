@@ -20,7 +20,7 @@
 
 * Retries -- Subodh Iyengar
 * Secondary Certificates -- Mike Bishop
-* [Lightning Talks](Lightning-Talks)
-* Blind Caching -- Martin Thomson
 * [JFV](https://greenbytes.de/tech/webdav/httpws-2016-header-fields.pdf) - Julian Reschke
+* Blind Caching -- Martin Thomson
+* [Lightning Talks](Lightning-Talks)
 * Wrap-up
