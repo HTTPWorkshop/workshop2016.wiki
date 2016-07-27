@@ -32,6 +32,8 @@
 * Security / encryption requirements
 * Multiple metadata buckets / labels
 * Push as an extension?
+* Binary encoding of headers w/ data type awareness
+* EXTENDED_SETTINGS
 
 
 ## SciFi, Ponies and Rainbows
