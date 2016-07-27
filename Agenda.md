@@ -22,5 +22,5 @@
 * Secondary Certificates -- Mike Bishop
 * [Lightning Talks](Lightning-Talks)
 * Blind Caching -- Martin Thomson
-* JFV - Julian Reschke
+* [JFV](https://greenbytes.de/tech/webdav/httpws-2016-header-fields.pdf) - Julian Reschke
 * Wrap-up
