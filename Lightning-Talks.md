@@ -10,14 +10,13 @@
 
 ## Wednesday
 
+* H2 push from origin -- Moritz
+* a library for QUIC to relive h2 success -- Daniel
+* stale-if-error stale-while-revalidate -- Artur
 * Cross-origin Blinded Tokens -- Nick
-* Trailers -- Artur
 * Key -- mnot
 * Gzip dictionaries -- Vlad
-* stale-if-error stale-while-revalidate -- Artur
-* [Byte Ranges and Encryption Encoding](http://www.denstore.se/IETF/http-ws-2016-byte-ranges.pdf) -- Magnus W Slides
-* Push-Policy header field -- Hervé
-* [TLS Adoption, TLS 1.3 Implementations](https://drive.google.com/file/d/0B8m2iMhiJHBdZHEtaU1TRkhfenc/view?usp=sharing) -- EKR
-* H2 push from origin -- Moritz
 * Implementation debug output -- Cory
-* a library for QUIC to relive h2 success -- Daniel
+* Push-Policy header field -- Hervé
+* [Byte Ranges and Encryption Encoding](http://www.denstore.se/IETF/http-ws-2016-byte-ranges.pdf) -- Magnus W Slides
+* [TLS Adoption, TLS 1.3 Implementations](https://drive.google.com/file/d/0B8m2iMhiJHBdZHEtaU1TRkhfenc/view?usp=sharing) -- EKR
