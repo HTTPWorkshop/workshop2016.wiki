@@ -21,6 +21,6 @@
 * Retries -- Subodh Iyengar
 * [JFV](https://greenbytes.de/tech/webdav/httpws-2016-header-fields.pdf) - Julian Reschke
 * [Secondary Certificates](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/HTTP2%20Regrets.pdf) -- Mike Bishop
-* Blind Caching -- Martin Thomson
+* [Blind Caching](https://docs.google.com/presentation/d/1TJ-6cLd79zs_YqAWd4L4JLzm4T9b4U5FC0CiCIzvcRo/edit?usp=sharing) -- Martin Thomson
 * [Lightning Talks](Lightning-Talks)
 * Wrap-up
