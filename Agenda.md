@@ -19,8 +19,8 @@
 ## Wednesday
 
 * Retries -- Subodh Iyengar
-* [Secondary Certificates](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/HTTP2%20Regrets.pdf) -- Mike Bishop
 * [JFV](https://greenbytes.de/tech/webdav/httpws-2016-header-fields.pdf) - Julian Reschke
+* [Secondary Certificates](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/HTTP2%20Regrets.pdf) -- Mike Bishop
 * Blind Caching -- Martin Thomson
 * [Lightning Talks](Lightning-Talks)
 * Wrap-up
