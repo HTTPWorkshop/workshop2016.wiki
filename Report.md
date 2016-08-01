@@ -16,7 +16,11 @@ So far, the feedback from our participant survey is generally very positive, wit
 
 > It helped me gain a much broader perspective on the uses of HTTP and the way we increasingly need to design for a broader number of use cases as we move on.
 
+and
+
 > The opportunity to meet in person with implementers from the entire HTTP ecosystem was fascinating, and all the f2f discussions and opinion-sharing are really valuable (and a huge time-saving compared to following ietf/whatwg threads on a daily basis ;)
+
+and
 
 > [The best thing about it was] getting people from all relevant parties in the same room. Hearing people from different aspects of HTTP comment on the same subjects and make really quick agreements or disagreements on things.
 
