@@ -2,6 +2,8 @@
 
 ## Summary
 
+![](https://raw.githubusercontent.com/HTTPWorkshop/workshop2016/master/pictures/IMG_2737.jpg)
+
 In late July, 40 people came together in Stockholm to talk about HTTP over three days. These people included not only those active in the HTTP Working Group, but also engineers that don't necessarily have the time to track such efforts closely.
 
 As was the case last year, we deliberately kept the schedule loose and open, to encourage discussion in the room. You can see the talks that we invited to spur discussion on the [agenda](https://github.com/HTTPWorkshop/workshop2016/wiki/Agenda).
@@ -84,3 +86,5 @@ The attendees of the 2016 HTTP Workshop were (in alphabetical order):
 * Vlad Krasnov (Cloudflare)
 * Wenbo Zhu (Google)
 * Yoav Weiss (Akamai)
+
+![](https://raw.githubusercontent.com/HTTPWorkshop/workshop2016/master/pictures/IMG_2694.jpg)
