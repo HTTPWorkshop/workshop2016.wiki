@@ -3,7 +3,7 @@
 
 * Welcome, Introduction -- Mark Nottingham
 * [The State of HTTP](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/state.pdf) -- Mark Nottingham
-* [H2 Insights](https://www.ducksong.com/misc/httpws-16-mon.pdf) -- Patrick McManus
+* [H2 Insights](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/http2-review-data.pdf) -- Patrick McManus
 * [Server Push](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/server-push.pdf) -- Vlad Krasnov
 * [Cache Digest](https://github.com/HTTPWorkshop/workshop2016/blob/master/talks/cache-digests.pdf) -- Kazuho Oku
 * H2 Performance -- Moritz Steiner
