@@ -66,7 +66,7 @@ The attendees of the 2016 HTTP Workshop were (in alphabetical order):
 * Jana Iyengar (Google)
 * Julian Reschke (Greenbytes)
 * Kaoru Maeda (Lepidum)
-* Kazuho Oku (DeNA / h20)
+* Kazuho Oku (DeNA / h2o)
 * Leif Hedstrom (Apple / Apache)
 * Magnus Westerlund (Ericsson)
 * Mark Nottingham (Akamai)
