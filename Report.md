@@ -52,7 +52,7 @@ The attendees of the 2016 HTTP Workshop were (in alphabetical order):
 * Anna Brunstrom (KAU)
 * Anne van Kesteren (Mozilla)
 * Artur Bergman (Fastly)
-* Brad Fitzpatrick (Google)
+* Brad Fitzpatrick (Google / Go)
 * Bryan Call (Yahoo! / Apache)
 * Cory Benfield (HP / hyper)
 * Craig Taylor (BBC)
