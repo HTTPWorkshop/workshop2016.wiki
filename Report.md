@@ -26,9 +26,13 @@ and
 
 > [The best thing about it was] getting people from all relevant parties in the same room. Hearing people from different aspects of HTTP comment on the same subjects and make really quick agreements or disagreements on things.
 
-Out of eighteen respondents so far, 13 "strongly agree" that the Workshop was valuable, and 5 "agree." As was the case last year, they favoured the discussion time (both in the room and in the hallways) over presentations, although the presentations have had only positive feedback as well.
+and
 
-We received a number of suggestions about how to improve the workshop. Leading them were encouragement to improve diversity (something that the PC strongly desires), and to make the selection process more transparent. 
+> As someone who isn't part of the normal IETF process, hearing about what's going on and having a chance to give feedback to those with influence over the process is incredibly valuable. 
+
+Out of 23 respondents so far, 18 "strongly agree" that the Workshop was valuable, and 5 "agree." As was the case last year, they favoured the discussion time (both in the room and in the hallways) over presentations, although the presentations have had only positive feedback as well.
+
+We received a number of suggestions about how to improve the workshop. Leading them were encouragement to improve diversity (something that the PC strongly desires), manage the discussion more efficiently, and to make the selection process more transparent. 
 
 
 ## Will There Be Another HTTP Workshop?
